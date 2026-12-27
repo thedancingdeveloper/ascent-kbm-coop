@@ -1,0 +1,8 @@
+/ascent-kbm-handoff/
+/KbmCoopMVP/
+*.exe*
+*.dll
+*.log
+*.jmap
+*.zip
+*.tmp*
